@@ -1,5 +1,5 @@
-# Introdução
-# Objetivo do Projeto
+## Introdução
+### Objetivo do Projeto
 # Funcionalidades Principais
 # Metodologia Ágil para Desenvolvimento do Projeto:
 # Avaliação e Participação dos Alunos
