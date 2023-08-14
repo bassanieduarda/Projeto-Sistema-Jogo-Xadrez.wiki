@@ -2,8 +2,6 @@
 ## Objetivo do Projeto
 ## Funcionalidades Principais
 ## Metodologia Ágil para Desenvolvimento do Projeto:
-## Avaliação e Participação dos Alunos
-Os alunos serão incentivados a participar ativamente da discussão, propondo melhorias, identificando desafios e sugerindo soluções. A avaliação será baseada na qualidade das contribuições, engajamento nas discussões e colaboração no desenvolvimento do projeto. Atribuição de notas será transparente, considerando a participação individual e em grupo.
 
 ## Cronograma Proposto
 Duração Total: 17 semanas (aproximadamente 4 meses)
