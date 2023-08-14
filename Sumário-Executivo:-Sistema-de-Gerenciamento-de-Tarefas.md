@@ -1,7 +1,34 @@
 ## Introdução
+No mundo acelerado de hoje, manter-se organizado é essencial para maximizar a produtividade. O projeto de "Sistema de Gerenciamento de Tarefas" surge como uma solução para auxiliar os indivíduos no acompanhamento de suas tarefas diárias, desde compromissos importantes até tarefas rotineiras. Esta aplicação oferece uma maneira eficiente e estruturada de lidar com as atividades diárias, garantindo que nada seja esquecido ou negligenciado.
+
 ## Objetivo do Projeto
+O objetivo primordial deste projeto é criar um sistema completo de gerenciamento de tarefas que permita aos usuários criar, monitorar e organizar suas tarefas de maneira conveniente. A aplicação será desenvolvida em C# e utilizará o Entity Framework Core para persistência de dados, bem como seguirá os princípios da Orientação a Objetos para construir uma estrutura de código coesa e expansível. O projeto visa proporcionar aos usuários uma ferramenta que ajude a aumentar sua eficiência, reduzir o estresse e otimizar seu tempo.
+
 ## Funcionalidades Principais
+Adição e Edição de Tarefas: Os usuários poderão criar novas tarefas, atribuindo-lhes títulos, descrições, datas de prazo e prioridades. Também poderão editar as informações das tarefas existentes quando necessário.
+
+Marcação de Tarefas Concluídas: O sistema permitirá que os usuários marquem tarefas como concluídas, auxiliando-os a manter o controle das atividades já finalizadas.
+
+Visualização Ordenada: As tarefas serão organizadas por prioridade e data de prazo, possibilitando que os usuários priorizem suas atividades mais importantes.
+
+Lembretes e Notificações: A aplicação fornecerá a opção de definir lembretes para tarefas com prazos próximos, auxiliando os usuários a não perderem datas importantes.
+
+Persistência de Dados: Utilizando o Entity Framework Core, as tarefas serão persistentes, permitindo que os usuários acessem suas informações sempre que necessário.
+
 ## Metodologia Ágil para Desenvolvimento do Projeto:
+Levantamento de Requisitos: Compreender profundamente as necessidades dos usuários para definir as funcionalidades essenciais da aplicação.
+
+Definição de Backlog: Criar uma lista de tarefas detalhadas (backlog) com prioridades, que guiará o desenvolvimento em sprints.
+
+Sprints: Dividir o desenvolvimento em sprints curtas e focadas, geralmente de 2 a 4 semanas. Cada sprint resultará em incrementos funcionais da aplicação.
+
+Reuniões Diárias: Realizar reuniões diárias curtas para discutir progresso, obstáculos e ajustar planos conforme necessário.
+
+Feedback Contínuo: Obter feedback dos usuários após cada sprint, permitindo ajustes de acordo com as necessidades em constante evolução.
+
+Testes Contínuos: Realizar testes unitários e de integração para garantir a qualidade do código e da aplicação como um todo.
+
+Iterações e Aprendizado: Aplicar os aprendizados de cada sprint para melhorar a eficiência e a qualidade do desenvolvimento nas iterações subsequentes.
 
 ## Cronograma Proposto
 Duração Total: 17 semanas (aproximadamente 4 meses)
