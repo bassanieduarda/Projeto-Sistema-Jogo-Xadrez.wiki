@@ -67,37 +67,37 @@ Duração Total: 17 semanas (aproximadamente 4 meses)
 - Definir a arquitetura básica do jogo, incluindo classes principais e lógica de movimento das peças.
 
 ### Sprint 2 (28/08/2023 - 10/09/2023): Configuração e Tabuleiro Interativo
-- Planejar as tarefas específicas a serem implementadas no Sprint 1.
+- Planejar as tarefas específicas a serem implementadas no Sprint 2.
 - Desenvolver a estrutura do tabuleiro interativo e as classes das peças de xadrez.
 - Implementar a lógica inicial de movimento das peças, permitindo que elas se movam pelo tabuleiro.
 
 ### Sprint 3 (11/09/2023 - 24/09/2023): Lógica de Movimento e Modos de Jogo
-- Planejar as tarefas específicas a serem implementadas no Sprint 2.
+- Planejar as tarefas específicas a serem implementadas no Sprint 3.
 - Aperfeiçoar a lógica de movimento das peças, respeitando as regras do jogo.
 - Implementar o modo de jogador contra jogador local, permitindo que dois jogadores compartilhem o mesmo dispositivo.
 
 ### Sprint 4 (25/09/2023 - 08/10/2023): Lógica Avançada e Interface Gráfica
-- Planejar as tarefas específicas a serem implementadas no Sprint 3.
+- Planejar as tarefas específicas a serem implementadas no Sprint 4.
 - Implementar a captura de peças, verificação de xeque e xeque-mate.
 - Aprimorar a interface gráfica para exibir as peças, os movimentos legais e as opções do jogo de forma clara.
 
 ### Sprint 5 (09/10/2023 - 22/10/2023): Modo de Jogador contra Computador e Análise de Partidas
-- Planejar as tarefas específicas a serem implementadas no Sprint 4.
+- Planejar as tarefas específicas a serem implementadas no Sprint 5.
 - Desenvolver um sistema de IA para o modo de jogador contra computador, com diferentes níveis de dificuldade.
 - Implementar a funcionalidade de histórico de partidas e análise de partidas.
 
 ### Sprint 6 (23/10/2023 - 05/11/2023): Testes e Refinamento
-- Planejar as tarefas específicas a serem implementadas no Sprint 5.
+- Planejar as tarefas específicas a serem implementadas no Sprint 6.
 - Realizar testes intensivos em todas as funcionalidades implementadas até o momento.
 - Corrigir problemas e aprimorar a jogabilidade com base no feedback dos testes.
 
 ### Sprint 7 (06/11/2023 - 19/11/2023): Polimento e Interface de Usuário Avançada
-- Planejar as tarefas específicas a serem implementadas no Sprint 6.
+- Planejar as tarefas específicas a serem implementadas no Sprint 7.
 - Adicionar recursos de polimento, como destaque de movimentos possíveis e indicadores de xeque.
 - Aprimorar a interface de usuário para proporcionar uma experiência mais atraente e intuitiva.
 
 ### Sprint 8 (20/11/2023 - 03/12/2023): Testes Finais e Ajustes**
-- Planejar as tarefas específicas a serem implementadas no Sprint 7.
+- Planejar as tarefas específicas a serem implementadas no Sprint 8.
 - Realizar testes finais para garantir que todas as funcionalidades estejam funcionando corretamente.
 - Fazer os ajustes finais com base no feedback dos testes.
 - Realizar os últimos testes de integração e desempenho.
