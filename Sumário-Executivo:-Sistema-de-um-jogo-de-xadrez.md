@@ -6,11 +6,15 @@ O objetivo deste projeto é criar um jogo de xadrez totalmente funcional em C#. 
 
 ## Funcionalidades Principais
 
-Tabuleiro Interativo: Implementar um tabuleiro de xadrez 8x8 com coordenadas para cada célula.
-Lógica de Movimento das Peças: Desenvolver a lógica para permitir movimentos legais das peças, incluindo regras de movimento específicas de cada peça (torre, cavalo, bispo, rainha, rei e peões).
-Modos de Jogo: Oferecer modos de jogo para jogador contra jogador (local) e jogador contra computador (diferentes níveis de dificuldade).
+### Tabuleiro Interativo: 
+Implementar um tabuleiro de xadrez 8x8 com coordenadas para cada célula.
+### Lógica de Movimento das Peças:
+Desenvolver a lógica para permitir movimentos legais das peças, incluindo regras de movimento específicas de cada peça (torre, cavalo, bispo, rainha, rei e peões).
+### Modos de Jogo: 
+Oferecer modos de jogo para jogador contra jogador (local) e jogador contra computador (diferentes níveis de dificuldade).
 Captura de Peças e Verificação de Xeque e Xeque-Mate: Implementar a lógica para capturar peças, verificar se o rei está em xeque e determinar se ocorreu um xeque-mate.
-Histórico de Partidas: Manter um histórico das partidas jogadas, incluindo os movimentos realizados, resultados e datas.
+### Histórico de Partidas: 
+Manter um histórico das partidas jogadas, incluindo os movimentos realizados, resultados e datas.
 Interface Gráfica: Desenvolver uma interface gráfica que mostre o tabuleiro, as peças e as opções do jogo de forma clara e intuitiva.
 
 
