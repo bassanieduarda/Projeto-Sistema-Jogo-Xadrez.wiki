@@ -8,30 +8,40 @@ O objetivo deste projeto é criar um jogo de xadrez totalmente funcional em C#. 
 
 #### Tabuleiro Interativo: 
 Implementar um tabuleiro de xadrez 8x8 com coordenadas para cada célula.
-### Lógica de Movimento das Peças:
+#### Lógica de Movimento das Peças:
 Desenvolver a lógica para permitir movimentos legais das peças, incluindo regras de movimento específicas de cada peça (torre, cavalo, bispo, rainha, rei e peões).
-### Modos de Jogo: 
+#### Modos de Jogo: 
 Oferecer modos de jogo para jogador contra jogador (local) e jogador contra computador (diferentes níveis de dificuldade).
 Captura de Peças e Verificação de Xeque e Xeque-Mate: Implementar a lógica para capturar peças, verificar se o rei está em xeque e determinar se ocorreu um xeque-mate.
-### Histórico de Partidas: 
+#### Histórico de Partidas: 
 Manter um histórico das partidas jogadas, incluindo os movimentos realizados, resultados e datas.
 Interface Gráfica: Desenvolver uma interface gráfica que mostre o tabuleiro, as peças e as opções do jogo de forma clara e intuitiva.
 
 
 ## Metodologia Ágil para Desenvolvimento do Projeto:
-Levantamento de Requisitos: Compreender profundamente as necessidades dos usuários para definir as funcionalidades essenciais da aplicação.
+#### Levantamento de Requisitos:
+Identificar os requisitos de funcionalidade e design do jogo.
 
-Definição de Backlog: Criar uma lista de tarefas detalhadas (backlog) com prioridades, que guiará o desenvolvimento em sprints.
+#### Modelagem das Classes:
+Criar classes para representar o tabuleiro, as peças, os jogadores e a lógica do jogo.
 
-Sprints: Dividir o desenvolvimento em sprints curtas e focadas, geralmente de 2 a 4 semanas. Cada sprint resultará em incrementos funcionais da aplicação.
+#### Lógica de Movimento:
+Implementar a lógica de movimento individual para cada tipo de peça, respeitando as regras do xadrez.
 
-Reuniões Diárias: Realizar reuniões diárias curtas para discutir progresso, obstáculos e ajustar planos conforme necessário.
+#### Lógica de Jogo:
+Criar a lógica para verificar xeque, xeque-mate, movimentos legais e captura de peças.
 
-Feedback Contínuo: Obter feedback dos usuários após cada sprint, permitindo ajustes de acordo com as necessidades em constante evolução.
+#### Interface de Usuário:
+Desenvolver a interface gráfica usando Windows Forms ou WPF para exibir o tabuleiro e as peças.
 
-Testes Contínuos: Realizar testes unitários e de integração para garantir a qualidade do código e da aplicação como um todo.
+#### Modos de Jogo:
+Implementar os modos de jogador contra jogador e jogador contra computador, permitindo que os jogadores façam movimentos.
 
-Iterações e Aprendizado: Aplicar os aprendizados de cada sprint para melhorar a eficiência e a qualidade do desenvolvimento nas iterações subsequentes.
+#### Testes e Depuração:
+Testar o jogo para garantir que as funcionalidades funcionem corretamente e depurar qualquer problema encontrado.
+
+#### Interface de Usuário Avançada:
+Melhorar a interface gráfica, adicionando recursos como destaque de movimentos possíveis e indicadores de xeque.
 
 ## Cronograma Proposto
 Duração Total: 17 semanas (aproximadamente 4 meses)
