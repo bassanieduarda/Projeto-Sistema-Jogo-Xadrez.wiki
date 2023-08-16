@@ -19,29 +19,42 @@ Interface Gráfica: Desenvolver uma interface gráfica que mostre o tabuleiro, a
 
 
 ## Metodologia Ágil para Desenvolvimento do Projeto:
-#### Levantamento de Requisitos:
-Identificar os requisitos de funcionalidade e design do jogo.
 
-#### Modelagem das Classes:
-Criar classes para representar o tabuleiro, as peças, os jogadores e a lógica do jogo.
+#### Planejamento Inicial:
+   - Identificação dos requisitos básicos do jogo, como funcionalidades principais, modos de jogo e interações do usuário.
+   - Definição do backlog inicial, que lista as funcionalidades e tarefas necessárias para o desenvolvimento.
 
-#### Lógica de Movimento:
-Implementar a lógica de movimento individual para cada tipo de peça, respeitando as regras do xadrez.
+#### Sprints e Iterações:
+   - Divisão do desenvolvimento em sprints, que são períodos curtos (por exemplo, 2 semanas) para a implementação de funcionalidades específicas.
+   - Cada sprint começa com um planejamento, onde são selecionadas tarefas do backlog para serem implementadas nessa iteração.
 
-#### Lógica de Jogo:
-Criar a lógica para verificar xeque, xeque-mate, movimentos legais e captura de peças.
+#### Reuniões Diárias (Daily Standups):
+   - Realização de reuniões diárias curtas para a equipe compartilhar o progresso, identificar possíveis obstáculos e ajustar o plano conforme necessário.
+   - Cada membro da equipe responde a três perguntas: O que fiz ontem? O que farei hoje? Existe algum obstáculo que esteja me impedindo?
 
-#### Interface de Usuário:
-Desenvolver a interface gráfica usando Windows Forms ou WPF para exibir o tabuleiro e as peças.
+#### Desenvolvimento Incremental:
+   - Implementação das funcionalidades selecionadas para o sprint atual.
+   - Foco em entregar funcionalidades completas e testadas até o final do sprint.
 
-#### Modos de Jogo:
-Implementar os modos de jogador contra jogador e jogador contra computador, permitindo que os jogadores façam movimentos.
+#### Feedback Contínuo:
+   - Coleta de feedback regular dos stakeholders, incluindo a equipe de desenvolvimento, jogadores beta e outros envolvidos.
+   - Ajuste de planos e prioridades com base no feedback recebido.
 
-#### Testes e Depuração:
-Testar o jogo para garantir que as funcionalidades funcionem corretamente e depurar qualquer problema encontrado.
+#### Testes Contínuos:
+   - Realização de testes unitários e de integração conforme as funcionalidades são implementadas.
+   - Identificação e correção de problemas o mais cedo possível para garantir a qualidade do código.
 
-#### Interface de Usuário Avançada:
-Melhorar a interface gráfica, adicionando recursos como destaque de movimentos possíveis e indicadores de xeque.
+#### Demonstrações do Sprint (Sprint Reviews):
+   - Ao final de cada sprint, realização de uma reunião para demonstrar as funcionalidades concluídas aos stakeholders.
+   - Discussão sobre o que foi alcançado, feedback recebido e ajustes necessários no backlog.
+
+#### Retrospectivas do Sprint:
+   - Após a demonstração do sprint, realização de uma retrospectiva para avaliar o sprint anterior.
+   - Identificação de pontos fortes, pontos fracos e oportunidades de melhoria no processo de desenvolvimento.
+
+#### Iterações Sucessivas:
+   - Após a retrospectiva, início de um novo sprint com base nas lições aprendidas no sprint anterior.
+   - Revisão e ajuste contínuo do backlog para garantir que as prioridades estejam alinhadas às necessidades em evolução.
 
 ## Cronograma Proposto
 Duração Total: 17 semanas (aproximadamente 4 meses)
