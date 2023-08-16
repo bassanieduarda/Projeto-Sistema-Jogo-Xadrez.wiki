@@ -1,19 +1,18 @@
 ## Introdução
-No mundo acelerado de hoje, manter-se organizado é essencial para maximizar a produtividade. O projeto de "Sistema de Gerenciamento de Tarefas" surge como uma solução para auxiliar os indivíduos no acompanhamento de suas tarefas diárias, desde compromissos importantes até tarefas rotineiras. Esta aplicação oferece uma maneira eficiente e estruturada de lidar com as atividades diárias, garantindo que nada seja esquecido ou negligenciado.
+O xadrez é um jogo de estratégia milenar que desafia os jogadores a planejarem movimentos cuidadosos e a anteciparem as ações do oponente. Este projeto visa criar um sistema completo de jogo de xadrez, oferecendo aos entusiastas da estratégia uma plataforma para desfrutar e aprimorar suas habilidades no jogo.
 
 ## Objetivo do Projeto
-O objetivo primordial deste projeto é criar um sistema completo de gerenciamento de tarefas que permita aos usuários criar, monitorar e organizar suas tarefas de maneira conveniente. A aplicação será desenvolvida em C# e utilizará o Entity Framework Core para persistência de dados, bem como seguirá os princípios da Orientação a Objetos para construir uma estrutura de código coesa e expansível. O projeto visa proporcionar aos usuários uma ferramenta que ajude a aumentar sua eficiência, reduzir o estresse e otimizar seu tempo.
+O objetivo deste projeto é criar um jogo de xadrez totalmente funcional em C#. A aplicação permitirá aos jogadores jogar partidas de xadrez em um ambiente digital, aplicando as regras do jogo e fornecendo uma experiência de usuário amigável e envolvente.
 
 ## Funcionalidades Principais
-Adição e Edição de Tarefas: Os usuários poderão criar novas tarefas, atribuindo-lhes títulos, descrições, datas de prazo e prioridades. Também poderão editar as informações das tarefas existentes quando necessário.
 
-Marcação de Tarefas Concluídas: O sistema permitirá que os usuários marquem tarefas como concluídas, auxiliando-os a manter o controle das atividades já finalizadas.
+Tabuleiro Interativo: Implementar um tabuleiro de xadrez 8x8 com coordenadas para cada célula.
+Lógica de Movimento das Peças: Desenvolver a lógica para permitir movimentos legais das peças, incluindo regras de movimento específicas de cada peça (torre, cavalo, bispo, rainha, rei e peões).
+Modos de Jogo: Oferecer modos de jogo para jogador contra jogador (local) e jogador contra computador (diferentes níveis de dificuldade).
+Captura de Peças e Verificação de Xeque e Xeque-Mate: Implementar a lógica para capturar peças, verificar se o rei está em xeque e determinar se ocorreu um xeque-mate.
+Histórico de Partidas: Manter um histórico das partidas jogadas, incluindo os movimentos realizados, resultados e datas.
+Interface Gráfica: Desenvolver uma interface gráfica que mostre o tabuleiro, as peças e as opções do jogo de forma clara e intuitiva.
 
-Visualização Ordenada: As tarefas serão organizadas por prioridade e data de prazo, possibilitando que os usuários priorizem suas atividades mais importantes.
-
-Lembretes e Notificações: A aplicação fornecerá a opção de definir lembretes para tarefas com prazos próximos, auxiliando os usuários a não perderem datas importantes.
-
-Persistência de Dados: Utilizando o Entity Framework Core, as tarefas serão persistentes, permitindo que os usuários acessem suas informações sempre que necessário.
 
 ## Metodologia Ágil para Desenvolvimento do Projeto:
 Levantamento de Requisitos: Compreender profundamente as necessidades dos usuários para definir as funcionalidades essenciais da aplicação.
