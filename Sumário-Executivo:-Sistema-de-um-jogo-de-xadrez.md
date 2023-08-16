@@ -61,33 +61,46 @@ Duração Total: 17 semanas (aproximadamente 4 meses)
 
 ## Número de Sprints: 8 sprints de 2 semanas cada
 
-## Sprint 1 (14/08/2023 - 27/08/2023)
-Planejamento e Design Inicial: Definição da arquitetura do sistema. Escolha das tecnologias e ferramentas. Criação do design básico das interfaces.
+### Sprint 1 (14/08/2023 - 27/08/2023): Planejamento Inicial e Preparação
+- Definir os requisitos do jogo, incluindo funcionalidades principais, modos de jogo e interface de usuário.
+- Criar o backlog inicial com as tarefas necessárias para o desenvolvimento.
+- Definir a arquitetura básica do jogo, incluindo classes principais e lógica de movimento das peças.
 
-## Sprint 2 (28/08/2023 - 10/09/2023):
-Desenvolvimento do Módulo de Cadastro: Cadastro de produtos. Cadastro de fornecedores. Cadastro de categorias de produtos.
+### Sprint 2 (28/08/2023 - 10/09/2023): Configuração e Tabuleiro Interativo
+- Planejar as tarefas específicas a serem implementadas no Sprint 1.
+- Desenvolver a estrutura do tabuleiro interativo e as classes das peças de xadrez.
+- Implementar a lógica inicial de movimento das peças, permitindo que elas se movam pelo tabuleiro.
 
-## Sprint 3 (11/09/2023 - 24/09/2023):
-Desenvolvimento do Módulo de Estoque: Entrada de produtos no estoque. Saída de produtos do estoque. Relatórios de produtos em estoque.
+### Sprint 3 (11/09/2023 - 24/09/2023): Lógica de Movimento e Modos de Jogo
+- Planejar as tarefas específicas a serem implementadas no Sprint 2.
+- Aperfeiçoar a lógica de movimento das peças, respeitando as regras do jogo.
+- Implementar o modo de jogador contra jogador local, permitindo que dois jogadores compartilhem o mesmo dispositivo.
 
-## Sprint 4 (25/09/2023 - 08/10/2023):
-Desenvolvimento do Módulo de Vendas: Registro de vendas. Emissão de nota fiscal. Relatórios de vendas.
+### Sprint 4 (25/09/2023 - 08/10/2023): Lógica Avançada e Interface Gráfica
+- Planejar as tarefas específicas a serem implementadas no Sprint 3.
+- Implementar a captura de peças, verificação de xeque e xeque-mate.
+- Aprimorar a interface gráfica para exibir as peças, os movimentos legais e as opções do jogo de forma clara.
 
-## Sprint 5 (09/10/2023 - 22/10/2023):
-Integração entre Módulos e Testes: Integração entre os módulos de cadastro, estoque e vendas. Testes de integração. Correções de bugs identificados.
+### Sprint 5 (09/10/2023 - 22/10/2023): Modo de Jogador contra Computador e Análise de Partidas
+- Planejar as tarefas específicas a serem implementadas no Sprint 4.
+- Desenvolver um sistema de IA para o modo de jogador contra computador, com diferentes níveis de dificuldade.
+- Implementar a funcionalidade de histórico de partidas e análise de partidas.
 
-## Sprint 6 (23/10/2023 - 05/11/2023):
-Desenvolvimento de Funcionalidades Adicionais: Implementação de descontos/promoções nas vendas. Alertas de estoque baixo. Histórico de transações de um produto.
+### Sprint 6 (23/10/2023 - 05/11/2023): Testes e Refinamento
+- Planejar as tarefas específicas a serem implementadas no Sprint 5.
+- Realizar testes intensivos em todas as funcionalidades implementadas até o momento.
+- Corrigir problemas e aprimorar a jogabilidade com base no feedback dos testes.
 
-## Sprint 7 (06/11/2023 - 19/11/2023):
-Refinamento e Otimização: Melhorias na interface do usuário. Otimização de performance. Implementação de feedbacks recebidos.
+### Sprint 7 (06/11/2023 - 19/11/2023): Polimento e Interface de Usuário Avançada
+- Planejar as tarefas específicas a serem implementadas no Sprint 6.
+- Adicionar recursos de polimento, como destaque de movimentos possíveis e indicadores de xeque.
+- Aprimorar a interface de usuário para proporcionar uma experiência mais atraente e intuitiva.
 
-## Sprint 8 (20/11/2023 - 03/12/2023):
-Testes Finais, Documentação e Preparação para Entrega: Testes finais em todo o sistema. Elaboração da documentação final. Preparação para a apresentação e entrega do projeto. Entrega Final e Validação (04/12/2023 - 07/12/2023):
-
-Apresentação do projeto. Validação e feedback final. Atribuição de notas.
-
-Essa divisão permite uma progressão lógica no desenvolvimento do projeto, começando com os fundamentos e avançando para funcionalidades mais complexas. Além disso, garante tempo para testes, refinamentos e preparação para a entrega final.
+### Sprint 8 (20/11/2023 - 03/12/2023): Testes Finais e Ajustes**
+- Planejar as tarefas específicas a serem implementadas no Sprint 7.
+- Realizar testes finais para garantir que todas as funcionalidades estejam funcionando corretamente.
+- Fazer os ajustes finais com base no feedback dos testes.
+- Realizar os últimos testes de integração e desempenho.
 
 ## Conclusão
-Destacar a relevância prática do projeto, não apenas como uma atividade acadêmica, mas como uma oportunidade de simular desafios reais do mercado de trabalho em desenvolvimento de software.
+Ao final deste projeto, espera-se ter um jogo de xadrez funcional em C# que permita aos jogadores experimentar a emoção e desafio deste clássico jogo de estratégia. Através da implementação da lógica de movimento das peças e da lógica do jogo, bem como da criação de uma interface de usuário amigável, este jogo de xadrez em C# será uma representação digital autêntica do jogo de tabuleiro original.
