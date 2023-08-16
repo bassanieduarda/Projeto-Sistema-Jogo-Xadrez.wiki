@@ -6,7 +6,7 @@ O objetivo deste projeto é criar um jogo de xadrez totalmente funcional em C#. 
 
 ## Funcionalidades Principais
 
-### Tabuleiro Interativo: 
+#### Tabuleiro Interativo: 
 Implementar um tabuleiro de xadrez 8x8 com coordenadas para cada célula.
 ### Lógica de Movimento das Peças:
 Desenvolver a lógica para permitir movimentos legais das peças, incluindo regras de movimento específicas de cada peça (torre, cavalo, bispo, rainha, rei e peões).
