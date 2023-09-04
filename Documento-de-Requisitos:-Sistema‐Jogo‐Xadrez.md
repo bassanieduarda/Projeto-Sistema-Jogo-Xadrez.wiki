@@ -2,10 +2,10 @@
 Nesta seção, você deve fornecer uma visão geral do seu projeto. 
 
 **1.1 Propósito**
-- Descreva por que você está criando esse sistema de jogo de xadrez em C#. Qual é o objetivo geral do projeto?
+Este documento tem como propósito definir os requisitos funcionais e não funcionais para o desenvolvimento do Sistema Jogo de Xadrez.
 
 **1.2 Escopo**
-- Delimite o escopo do projeto. Quais funcionalidades e recursos específicos estão incluídos no sistema de jogo de xadrez? Isso pode incluir a plataforma em que o jogo será executado e quaisquer limitações.
+O sistema proposto visa otimizar o Sistema Jogo de Xadrez, permitir Funcionalidades do Jogo, Implementar Regras do Xadrez, Análise de Partidas.
 
 ### 2.Requisitos Funcionais (RF):
 
